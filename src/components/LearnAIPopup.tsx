@@ -45,13 +45,19 @@ export default function LearnAIPopup() {
         <div className="fixed bottom-6 right-6 z-50 animate-fade-in-up">
             <div className="relative overflow-hidden rounded-2xl bg-[#0F172A] border border-nord8/40 shadow-2xl shadow-nord8/20 w-[320px] backdrop-blur-xl">
                 {/* Glow effects */}
-                <div className="absolute top-0 right-0 -mr-8 -mt-8 w-32 h-32 bg-nord8/20 rounded-full blur-3xl" />
-                <div className="absolute bottom-0 left-0 -ml-8 -mb-8 w-24 h-24 bg-nord14/20 rounded-full blur-2xl" />
+                <div className="pointer-events-none absolute top-0 right-0 -mr-8 -mt-8 w-32 h-32 bg-nord8/20 rounded-full blur-3xl" />
+                <div className="pointer-events-none absolute bottom-0 left-0 -ml-8 -mb-8 w-24 h-24 bg-nord14/20 rounded-full blur-2xl" />
 
                 {/* Close Button */}
                 <button
-                    onClick={() => setIsVisible(false)}
-                    className="absolute top-3 right-3 p-1 rounded-full bg-slate-800/50 text-slate-400 hover:text-white hover:bg-slate-700 transition-colors z-10"
+                    type="button"
+                    aria-label="Close"
+                    onClick={(e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        setIsVisible(false);
+                    }}
+                    className="absolute top-2 right-2 z-20 inline-flex h-8 w-8 items-center justify-center rounded-full bg-slate-800/80 text-slate-300 hover:text-white hover:bg-slate-700 transition-colors cursor-pointer"
                 >
                     <X size={16} />
                 </button>

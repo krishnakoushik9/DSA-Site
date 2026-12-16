@@ -3,7 +3,7 @@
 // Bump APP_VERSION here + add a CHANGELOG entry on every release.
 // ============================================================
 
-export const APP_VERSION = '2.0.1';
+export const APP_VERSION = '2.0.2';
 export const BUILD_DATE = '2026-12-16';
 
 export interface ChangelogEntry {
@@ -15,6 +15,16 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '2.0.2',
+        date: '2026-12-16',
+        label: 'patch',
+        title: 'Popup Fix & 3D Cleanup',
+        changes: [
+            { type: 'fix', text: 'Fixed Master AI Engineering popup close button being unclickable due to overlay layering.' },
+            { type: 'refactor', text: 'Removed Dancing Girl 3D model/component and unused 3D asset files from the site.' },
+        ],
+    },
     {
         version: '2.0.1',
         date: '2026-12-16',

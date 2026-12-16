@@ -2,9 +2,6 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import dynamic from 'next/dynamic';
-
-const DancingGirl3DLazy = dynamic(() => import('@/components/DancingGirl3D'), { ssr: false });
 import WeekCelebrationPopup from '@/components/WeekCelebrationPopup';
 import {
   Flame,
@@ -223,7 +220,6 @@ export default function DashboardPage() {
           })}
         </div>
       </div>
-      <DancingGirl3DLazy mode="dashboard" />
       <WeekCelebrationPopup />
     </div>
   );

@@ -38,8 +38,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAppStore } from '@/store/useAppStore';
 import { getUserCount } from '@/lib/firebase';
 
-const DancingGirl3DLazy = dynamic(() => import('@/components/DancingGirl3D'), { ssr: false });
-
 const STEPS = {
     USERNAME: 'username',
     PASSCODE: 'passcode',
@@ -1178,8 +1176,6 @@ export default function LoginPage() {
                     </div>
                 </>
             )}
-
-            <DancingGirl3DLazy mode="login" />
         </div>
     );
 }
