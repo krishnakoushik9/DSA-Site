@@ -3,8 +3,8 @@
 // Bump APP_VERSION here + add a CHANGELOG entry on every release.
 // ============================================================
 
-export const APP_VERSION = '2.0.0';
-export const BUILD_DATE = '2026-07-16';
+export const APP_VERSION = '2.0.1';
+export const BUILD_DATE = '2026-12-16';
 
 export interface ChangelogEntry {
     version: string;
@@ -15,6 +15,16 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '2.0.1',
+        date: '2026-12-16',
+        label: 'patch',
+        title: 'Login Flow Cleanup',
+        changes: [
+            { type: 'refactor', text: 'Removed mandatory CMRCET roll-number verification popup after login; users go directly to the app after authentication.' },
+            { type: 'fix', text: 'Removed profile verification gate from AuthGuard to prevent login flow blocking.' },
+        ],
+    },
     {
         version: '2.0.0',
         date: '2026-07-16',
